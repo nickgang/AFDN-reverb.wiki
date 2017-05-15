@@ -2,6 +2,7 @@
 (High-Order) Ambisonics Feedback Delay Network Reverb
 
 Nick Gang & Wisam Reid
+
 Sound in Space, Spring 2017 
 
 ### Overview
