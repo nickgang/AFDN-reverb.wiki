@@ -1,7 +1,8 @@
 # AFDN-reverb
 (High-Order) Ambisonics Feedback Delay Network Reverb
 
-©2017 Nick Gang & Wisam Reid
+Nick Gang & Wisam Reid
+Sound in Space, Spring 2017 
 
 ### Overview
 This projects sets out to create a reverb architecture with the following qualities:
