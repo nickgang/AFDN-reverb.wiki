@@ -15,18 +15,13 @@ The reverb architecture described here has the following qualities:
 ### What's Done
 - Diagrams of the current architecture are available here 
 - Early reflection and late field FDNs implemented in gen~ code
-- 2D rotations implemented in test patch using spat
+- 3rd order rotation matrix implemented in max using gen~
+- Faust library and demo files implementing algorithm now available
 - Faust code compiling live in Max using the faustgen~ object
-- Faust code for our modified AFDN alg is in progress
-- ZitaRev1FDN implementation currently used for comparing our late field FDN
-- Max testing environment is running in the listening room
+- Max testing environment allows for direct comparison with a mono source that is encoded AFTER being reverberated
 
 ### What's Left
-- Complete early reflection panning with a rotation matrix defined in real time, replacing the spat panner in the testing environment patch.
-- Finish Faust implementation of the gen~ AFDN algorithm
-- Stability analysis of late-field FDN, blowing up at certain t60 values right now
-- Set up controlled comparisons
-
+- Edit sound field rotation matrix in Faust to accept ACN ordering
 
 ### Stretch Goals
 - Tie delay-line lengths to physical descriptions of simple rooms
