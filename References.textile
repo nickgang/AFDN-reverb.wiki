@@ -32,6 +32,14 @@
   booktitle={Proc. of the Int. Ambisonics Symposium, Graz, Austria},
   year={2009}
 }
+# Wiggins & Dring, "AmbiFreeVerb 2—Development of a 3D Ambisonic Reverb with Spatial Warping and Variable Scattering"
+@inproceedings{wiggins2016ambifreeverb,
+  title={AmbiFreeVerb 2—Development of a 3D Ambisonic Reverb with Spatial Warping and Variable Scattering},
+  author={Wiggins, Bruce and Dring, Mark},
+  booktitle={Audio Engineering Society Conference: 2016 AES International Conference on Sound Field Control},
+  year={2016},
+  organization={Audio Engineering Society}
+}
 # Zotter, "Analysis and Synthesis of Sound-Radiation with Spherical Arrays"
 @book{zotter2009analysis,
   title={Analysis and synthesis of sound-radiation with spherical arrays},
