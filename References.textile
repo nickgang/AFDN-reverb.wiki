@@ -32,6 +32,13 @@
   booktitle={Proc. of the Int. Ambisonics Symposium, Graz, Austria},
   year={2009}
 }
+# Zotter, "Analysis and Synthesis of Sound-Radiation with Spherical Arrays"
+@book{zotter2009analysis,
+  title={Analysis and synthesis of sound-radiation with spherical arrays},
+  author={Zotter, Franz},
+  year={2009},
+  publisher={Citeseer}
+}
 # Ivanic et al, "Rotation matrices for Real Spherical Harmonics. Direct Determination by Recursion"
 @article{ivanic1996rotation,
   title={Rotation matrices for real spherical harmonics. Direct determination by recursion},
