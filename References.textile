@@ -1,0 +1,22 @@
+# Valimaki, "50 Years of artificial reverberation"
+@article{valimaki2012fifty,
+  title={Fifty years of artificial reverberation},
+  author={Valimaki, Vesa and Parker, Julian D and Savioja, Lauri and Smith, Julius O and Abel, Jonathan S},
+  journal={IEEE Transactions on Audio, Speech, and Language Processing},
+  volume={20},
+  number={5},
+  pages={1421--1448},
+  year={2012},
+  publisher={IEEE}
+}
+# Ivanic et al, "Rotation matrices for real spherical harmonics. Direct determination by recursion"
+@article{ivanic1996rotation,
+  title={Rotation matrices for real spherical harmonics. Direct determination by recursion},
+  author={Ivanic, Joseph and Ruedenberg, Klaus},
+  journal={The Journal of Physical Chemistry},
+  volume={100},
+  number={15},
+  pages={6342--6347},
+  year={1996},
+  publisher={ACS Publications}
+}
