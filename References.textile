@@ -1,4 +1,12 @@
-# Valimaki, "50 Years of artificial reverberation"
+# Lopez-Lezcano, "An Architecture for Reverberation in High Order Ambisonics"
+@inproceedings{lopez2014architecture,
+  title={An Architecture for Reverberation in High Order Ambisonics},
+  author={Lopez-Lezcano, Fernando},
+  booktitle={Audio Engineering Society Convention 137},
+  year={2014},
+  organization={Audio Engineering Society}
+}
+# Valimaki, "50 Years of Artificial Reverberation"
 @article{valimaki2012fifty,
   title={Fifty years of artificial reverberation},
   author={Valimaki, Vesa and Parker, Julian D and Savioja, Lauri and Smith, Julius O and Abel, Jonathan S},
@@ -9,7 +17,7 @@
   year={2012},
   publisher={IEEE}
 }
-# Ivanic et al, "Rotation matrices for real spherical harmonics. Direct determination by recursion"
+# Ivanic et al, "Rotation matrices for Real Spherical Harmonics. Direct Determination by Recursion"
 @article{ivanic1996rotation,
   title={Rotation matrices for real spherical harmonics. Direct determination by recursion},
   author={Ivanic, Joseph and Ruedenberg, Klaus},
