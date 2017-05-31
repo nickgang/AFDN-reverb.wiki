@@ -6,6 +6,14 @@
   year={2014},
   organization={Audio Engineering Society}
 }
+# Jot & Chaigne, "Digital Delay Networks for Designing Artificial Reverberators"
+@inproceedings{jot1991digital,
+  title={Digital delay networks for designing artificial reverberators},
+  author={Jot, Jean-Marc and Chaigne, Antoine},
+  booktitle={Audio Engineering Society Convention 90},
+  year={1991},
+  organization={Audio Engineering Society}
+}
 # Valimaki, "50 Years of Artificial Reverberation"
 @article{valimaki2012fifty,
   title={Fifty years of artificial reverberation},
