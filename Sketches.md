@@ -1,1 +1,3 @@
 Preliminary design sketches, coming soon...
+
+![Notebook](https://drive.google.com/file/d/0BymadV9GOBSkaEJHWV9HcDNKYW8/view?usp=sharing)
