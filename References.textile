@@ -25,6 +25,13 @@
   year={2012},
   publisher={IEEE}
 }
+# Anderson & Costello, "Adapting Artificial Reverberation Architectures for B-Format Signal Processing"
+@inproceedings{anderson2009adapting,
+  title={Adapting artificial reverberation architectures for B-format signal processing},
+  author={Anderson, Joseph and Costello, Sean},
+  booktitle={Proc. of the Int. Ambisonics Symposium, Graz, Austria},
+  year={2009}
+}
 # Ivanic et al, "Rotation matrices for Real Spherical Harmonics. Direct Determination by Recursion"
 @article{ivanic1996rotation,
   title={Rotation matrices for real spherical harmonics. Direct determination by recursion},
