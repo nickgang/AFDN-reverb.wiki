@@ -1,1 +1,3 @@
-# Normalization of W Channel
+## Normalization of W Channel
+
+## Spherical Harmonic Rotation
