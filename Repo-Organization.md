@@ -1,6 +1,6 @@
 ## Max:
-- Source/Max/lib/ : Directory containing abstractions and subpatches used in Max implementation of reverb effect. Users may refer to these, but they need not be opened to run the effect. 
-- Source/Max/TestingEnvironments/reverb-rotation-test-FDN.maxpat : Patch for listening to sound sources through the reverb effect. Uses IRCAM Spat objects for metering, encoding, and UI elements. These objects may be removed for uses without access to Spat.
+- Max/lib/ : Directory containing abstractions and subpatches used in Max implementation of reverb effect. Users may refer to these, but they need not be opened to run the effect. 
+- Max/TestingEnvironments/reverb-rotation-test-FDN.maxpat : Patch for listening to sound sources through the reverb effect. Uses IRCAM Spat objects for metering, encoding, and UI elements. These objects may be removed for uses without access to Spat.
 
 ## FAUST:
 - Source/FAUST/AFDN.lib: A library file containing all modules necessary to run the AFDN reverb algorithm.
