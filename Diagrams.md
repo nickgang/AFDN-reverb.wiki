@@ -9,3 +9,6 @@
 
 ## Late Field FDN Signal Flow
 ![Late Field](https://docs.google.com/drawings/d/1jDCrju9sDxMatSKPqoZenQeR96_ixKhlVzfMzAg5kK4/pub?w=1201&h=714)
+
+## Faust Block Diagram
+![Faust](https://drive.google.com/file/d/0BymadV9GOBSkZHBVdjdtY0pQWUE/view?usp=sharing)
