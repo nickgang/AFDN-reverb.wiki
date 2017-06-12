@@ -16,14 +16,11 @@ The reverb architecture described here has the following qualities:
 - Diagrams of the current architecture are available here 
 - Early reflection and late field FDNs implemented in gen~ code
 - 3rd order rotation matrix implemented in max using gen~
-- Faust library and demo files implementing algorithm now available
+- Faust library and demo files implementing algorithm from 1st-3rd order
 - Faust code compiling live in Max using the faustgen~ object
-- Max testing environment allows for direct comparison with a mono source that is encoded AFTER being reverberated
+- Max testing environments for running gen~ code and Faust code in real time
 
-### What's Left
-- Edit sound field rotation matrix in Faust to accept ACN ordering
-
-### Stretch Goals
+### Future Work
 - Tie delay-line lengths to physical descriptions of simple rooms
 - Implement additional filter in wet signal path to simulate different wall materials
 - ‘Ambisonics mangler effect’: This was our discarded initial thought for creating late-field, but it could lead to a cool effect. Each of the N ambisonics channels is added to a set of L delay lines through an NxL mixing matrix. These delay lines go through an FDN and are output as N channels to be decoded with an ambisonics decoder. Different LxL feedback mixing matrices may produce different styles of ‘spatial blurring’.
