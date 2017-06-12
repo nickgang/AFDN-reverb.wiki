@@ -1,5 +1,3 @@
-## Normalization of W Channel
-
 ## Spherical Harmonic Rotation
 
 ## Ambisonic to Binaural Decoding
